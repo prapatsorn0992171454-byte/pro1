@@ -1,49 +1,112 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ประวัติส่วนตัว | My Profile</title>
-<link rel="stylesheet" href="pro1css.css">
-</head>
-<body>
-<!-- ส่วนแนะนำตัว -->
-    นายปรวีร์ แสงฟ้าสกุลไท
-    <p>ชื่อเล่น : ไบร์ท</p>
-    <p>นักเรียนชั้นมัธยมศึกษาปีที่ 4</p>
-    <p>ยินดีต้อนรับเข้าสู่เว็บไซต์ประวัติส่วนตัวของฉัน</p>
-<!-- 1. ข้อมูลส่วนตัว -->
-    1. ประวัติส่วนตัว
-    <p><b>ชื่อ-นามสกุล :</b> นายปรวีร์ แสงฟ้าสกุลไท</p>
-    <p><b>ชื่อเล่น :</b> ไบร์ท</p>
-    <p><b>วันเกิด :</b> 20 กันยายน 2554</p>
-    <p><b>อายุ :</b> 15 ปี</p>
-    <p><b>เพศ :</b> ชาย</p>
-    <p><b>สัญชาติ :</b> ไทย</p>
-    <p><b>เชื้อชาติ :</b> ไทย</p>
-    <p><b>ศาสนา :</b> พุทธ</p>
-    <p><b>กรุ๊ปเลือด :</b> B</p>
-    <p><b>ที่อยู่ :</b> จังหวัดนนทบุรี ประเทศไทย</p>
-    <p><b>คติประจำใจ :</b>
-ความขี้เกียจทำให้อายุยืนยาว</p>
-<!--  ประวัติการศึกษา -->
-    3. ประวัติการศึกษา
-        <p>ระดับประภม</p>
-        <p>โรงเรียนนวมินทราชินูทิศ</p>
-<!--  ความสามารถ -->
-    4. ความสามารถพิเศษ
-        <p>ความขี้เกียจ</p>
-<!--  งานอดิเรก -->
-    5. งานอดิเรกและความสนใจ
-    <p>ดุอนิเมะ,เขียนโค้ด</p>
+/* นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts */
+@import url('https://googleapis.com');
 
-    เป้าหมายในอนาคต
-    <p>อยากทำงานเกี่ยวกับcyber Security</p>
-<!-- ติดต่อ -->
-    6. ช่องทางการติดต่อ
-    <p><b>Facebook :</b> ปรวีร์ แสงฟ้าสกุลไท</p>
-    <p><b>Instagram :</b> bright5.10</p>
-    <p><b>Email :</b> prapatsorn0992171454@email.com</p>
-    <p><b>โทรศัพท์ :</b> 0992171454</p>
-</body>
-</html>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* จัดหน้าเว็บให้อยู่ตรงกลางสไตล์กล่องการ์ด */
+html {
+    background-color: #0f172a; /* สีพื้นหลังนอกกรอบ (น้ำเงินเข้ม) */
+    padding: 30px 15px;
+    font-family: 'Prompt', sans-serif;
+}
+
+body {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: #1e293b; /* สีพื้นหลังกล่องข้อมูล */
+    color: #e2e8f0; /* สีตัวอักษรขาวนวล */
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.15);
+    line-height: 1.8;
+    
+    /* ทำให้ข้อความหัวข้อที่ไม่ได้อยู่ใน <p> เด่นขึ้นมา */
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #38bdf8;
+}
+
+/* จัดการตัวอักษรในแท็ก <p> ทั้งหมดให้กลับมาเป็นขนาดปกติ */
+p {
+    font-size: 1rem;
+    font-weight: 300;
+    color: #f1f5f9;
+    background-color: #0f172a;
+    padding: 10px 16px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border-left: 3px solid #334155;
+    transition: all 0.2s ease;
+}
+
+/* ลูกเล่นเวลาเอาเมาส์ไปชี้แต่ละบรรทัด */
+p:hover {
+    border-left-color: #38bdf8;
+    transform: translateX(5px);
+    background-color: #162032;
+}
+
+/* ตัวหนา (หัวข้อย่อย เช่น ชื่อ-นามสกุล, วันเกิด) */
+p b {
+    color: #94a3b8;
+    font-weight: 400;
+    display: inline-block;
+    min-width: 130px; /* จัดให้เครื่องหมาย : ตรงกันสวยงาม */
+}
+
+/* ตกแต่งส่วนแนะนำตัว 3 บรรทัดแรกให้ดูเด่นเหมือน Banner */
+p:nth-of-type(1),
+p:nth-of-type(2),
+p:nth-of-type(3) {
+    background-color: transparent;
+    border-left: none;
+    padding: 2px 0;
+    margin: 0;
+    color: #cbd5e1;
+}
+
+p:nth-of-type(3) {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #334155;
+    color: #38bdf8;
+}
+
+/* เน้นช่องคติประจำใจ (ลำดับที่ 14) */
+p:nth-of-type(14) {
+    border-left: 4px solid #f59e0b;
+    background-color: rgba(245, 158, 11, 0.1);
+    margin-bottom: 25px;
+}
+
+/* เน้นเป้าหมายในอนาคต (ลำดับที่ 19) */
+p:nth-of-type(19) {
+    border-left: 4px solid #10b981;
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #34d399;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+/* เว้นระยะห่างก่อนขึ้นหัวข้อใหญ่ถัดไป */
+p:nth-of-type(16),
+p:nth-of-type(17),
+p:nth-of-type(18) {
+    margin-bottom: 25px;
+}
+
+/* ปรับขนาดให้พอดีบนหน้าจอมือถือ */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 20px;
+        font-size: 1.15rem;
+    }
+    p b {
+        min-width: 110px;
+    }
+}
