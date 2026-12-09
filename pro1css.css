@@ -1,4 +1,4 @@
-/* นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts */
+
 @import url('https://googleapis.com');
 
 * {
@@ -37,5 +37,12 @@ h1 {
     font-family: "Kanit", sans-serif;
   font-weight: 700;
   font-style: normal;
+}
+
+.box {
+  border: 2px solid #2563eb; /* ความหนา รูปแบบ สี */
+  border-radius: 12px;        /* ทำมุมโค้ง */
+  padding: 16px;              /* เว้นระยะห่างด้านในไม่ให้เนื้อหาชิดกรอบ */
+  background-color: #2563eb;
 }
 
