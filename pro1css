@@ -1,0 +1,41 @@
+/* นำเข้าฟอนต์ภาษาไทยสวยๆ จาก Google Fonts */
+@import url('https://googleapis.com');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* จัดหน้าเว็บให้อยู่ตรงกลางสไตล์กล่องการ์ด */
+html {
+    background-color: #0f172a; /* สีพื้นหลังนอกกรอบ (น้ำเงินเข้ม) */
+    padding: 30px 15px;
+    font-family: 'Prompt', sans-serif;
+}
+
+body{background: #c0c322;
+    background: linear-gradient(0deg, rgba(192, 195, 34, 1) 26%, rgba(198, 253, 45, 1) 53%, rgba(45, 253, 166, 1) 78%);}
+
+*{
+   text-align: center;
+   
+    font-family: "Pridi", serif;
+    font-weight: 400;
+    font-style: normal;
+  
+  
+}
+
+h1 {
+    font-family: "Pridi", serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+.sa{
+
+    font-family: "Kanit", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
